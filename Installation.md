@@ -37,6 +37,8 @@ $ sh ./install.sh
 
 The default configuration files for custard are moved to `~/.config/custard`, and may be modified as necessary.
 
+The default configuration for sxhkd assumes that urxvt is installed. You may either install urxvt, or modify the configuration file for sxhkd which can be found at `~/.config/custard/sxhkdrc`.
+
 ## Manual
 
 First, clone custard to your computer, and run compile the program using `make`.
