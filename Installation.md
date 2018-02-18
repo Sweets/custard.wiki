@@ -23,6 +23,20 @@ $ git clone git://github.com/Airblader/xcb-util-xrm
 
 There are two methods to installing custard, one manual, and one automatic.
 
+## Automatic
+
+There is a script included with custard that will automatically compile and install custard, as well as copy over configurations to `~/.config/custard`. The script assumes that all dependencies have been met, and you should ensure that they are before running.
+
+Clone the repository, cd into it, and then run `install.sh`.
+
+```
+$ git clone https://github.com/Sweets/custard
+$ cd custard
+$ sh ./install.sh
+```
+
+The default configuration files for custard are moved to `~/.config/custard`, and may be modified as necessary.
+
 ## Manual
 
 First, clone custard to your computer, and run compile the program using `make`.
@@ -40,20 +54,6 @@ Default configurations for custard are provided in the `examples` directory in t
 From here, it's free range. You're free to configure and setup custard however you feel, though do refer to the configuration page.
 
 Note that when starting custard, you will be met with a black screen with no way to start applications. You must setup a hotkey daemon, and have it run before custard. Be sure to fork it into the background so that it doesn't block X.
-
-## Automatic
-
-There is a script included with custard that will automatically compile and install custard, as well as copy over configurations to `~/.config/custard`. The script assumes that all dependencies have been met, and you should ensure that they are before running.
-
-Clone the repository, cd into it, and then run `install.sh`.
-
-```
-$ git clone https://github.com/Sweets/custard
-$ cd custard
-$ sh ./install.sh
-```
-
-The default configuration files for custard are moved to `~/.config/custard`, and may be modified as necessary.
 
 # Post-Installation
 
