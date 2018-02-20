@@ -1,4 +1,4 @@
-* [Using custardctl](#using-custardctl)
+* [Using custardctl](Managing-Windows#using-custardctl)
     * [custard](#custard)
         * [stop](#stop)
         * [focus](#focus)
