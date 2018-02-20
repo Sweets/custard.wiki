@@ -2,6 +2,14 @@ custard is configured via the X resource manager. Most often, the Xresources fil
 
 There are fourteen modifiable settings, all of which should be put into an Xresources file. An example file is provided at `/examples/Xresources` in the repository.
 
+If the settings are in their own Xresources file, executing the following command will suffice.
+
+```
+$ xrdb -merge ~/.config/custard/Xresources
+```
+
+If the settings are in a pre-existing file, then the way that file is loaded should suffice without change.
+
 ## Configuring the virtual grid
 
 custard creates a virtual grid that windows are moved and sized about. By default, there is only two rows and three columns. The grid may also be offset from the top, left, right, or bottom of the screen, as well as create gaps between windows.
