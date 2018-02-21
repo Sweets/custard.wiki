@@ -8,7 +8,7 @@ The basic usage for custardctl is as follows: `custardctl [target] -[action] [ar
 
 The specific targets, as well as possible actions and required arguments are listed below.
 
-## `custard`
+## custard
 
 ### Actions
 
@@ -35,7 +35,7 @@ Cycles focus to the next or previous window in the stack.
 
 Note: `custard` is the default target for custardctl, and does not need to be specified (e.g., running `custardctl -focus next` is perfectly fine, and is preferred even to running `custardctl custard -focus next`).
 
-## `window`
+## window
 
 ### Actions
 
@@ -126,7 +126,7 @@ Closes the focused window
 
 ---
 
-## `workspace`
+## workspace
 
 ### Actions
 
