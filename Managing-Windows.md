@@ -14,20 +14,24 @@ The specific targets, as well as possible actions and required arguments are lis
 
 #### `stop`
 
-Stops custard.
-
 |Arguments|Output to FIFO|
 |-|-|
 |N/A|`+0.0.0;`|
 
-#### `focus`
+Stops custard.
 
-Cycles focus to the next or previous window in the stack.
+---
+
+#### `focus`
 
 |Arguments|Output to FIFO|
 |-|-|
 |`prev`|`+0.1.0;`|
 |`next`|`+0.1.1;`|
+
+Cycles focus to the next or previous window in the stack.
+
+---
 
 Note: `custard` is the default target for custardctl, and does not need to be specified (e.g., running `custardctl -focus next` is perfectly fine, and is preferred even to running `custardctl custard -focus next`).
 
@@ -37,8 +41,6 @@ Note: `custard` is the default target for custardctl, and does not need to be sp
 
 #### `move`
 
-Moves the focused window one unit on the grid in the given direction
-
 |Arguments|Output to FIFO|
 |-|-|
 |`up`|`+1.0.0;`|
@@ -46,10 +48,11 @@ Moves the focused window one unit on the grid in the given direction
 |`left`|`+1.0.2;`|
 |`right`|`+1.0.3;`|
 
+Moves the focused window one unit on the grid in the given direction
+
+---
+
 #### `expand`
-
-Expands the focused window one unit on the grid in the given direction
-
 
 |Arguments|Output to FIFO|
 |-|-|
@@ -58,9 +61,11 @@ Expands the focused window one unit on the grid in the given direction
 |`left`|`+1.1.2;`|
 |`right`|`+1.1.3;`|
 
-#### `contract`
+Expands the focused window one unit on the grid in the given direction
 
-Contracts the focused window one unit on the grid in the given direction
+---
+
+#### `contract`
 
 |Arguments|Output to FIFO|
 |-|-|
@@ -69,39 +74,39 @@ Contracts the focused window one unit on the grid in the given direction
 |`left`|`+1.2.2;`|
 |`right`|`+1.2.3;`|
 
-#### `relocate`
+Contracts the focused window one unit on the grid in the given direction
 
-Moves the focused window to the specified workspace
+---
+
+#### `relocate`
 
 |Arguments|Output to FIFO|
 |-|-|
 |`N`|`+1.3.N;`|
 
+Moves the focused window to the specified workspace
+
 Note: N is the specified workspace (e.g. `custardctl window -relocate 1` outputs `+1.3.1;` to the FIFO, and moves the focused window to workspace 1)
 
-#### `maximize`
+---
 
-Resizes the window to take up all units on the grid
+#### `maximize`
 
 |Arguments|Output to FIFO|
 |-|-|
 |N/A|`+1.5.0;`|
 
-#### `minimize`
+Resizes the window to take up all units on the grid
 
-Resizes the window to take up the default amount of units on the grid and moves to the default position on the grid
+---
+
+#### `minimize`
 
 |Arguments|Output to FIFO|
 |-|-|
 |N/A|`+1.6.0;`|
 
-#### `close`
-
-Closes the focused window
-
-|Arguments|Output to FIFO|
-|-|-|
-|N/A|`+1.4.0;`|
+Resizes the window to take up the default amount of units on the grid and moves to the default position on the grid
 
 Note: the default position and size of windows is determined by the amount of rows and columns custard is configured with.
 
@@ -109,39 +114,57 @@ If there is an even number of rows, the default Y span is 2 units, otherwise the
 
 Windows are always position to be in the center of the screen by default, based on the default X and Y span values.
 
+---
+
+#### `close`
+
+|Arguments|Output to FIFO|
+|-|-|
+|N/A|`+1.4.0;`|
+
+Closes the focused window
+
+---
+
 ## `workspace`
 
 ### Actions
 
 #### `attach`
 
-Attaches the given workspace, if it is detached
-
 |Arguments|Output to FIFO|
 |-|-|
 |`N`|`+2.0.N;`|
 
+Attaches the given workspace, if it is detached
+
 Note: N is the specified workspace (e.g. `custardctl workspace -attach 1` outputs `+2.0.1;` to the FIFO, and attaches workspace 1)
 
-#### `detach`
+---
 
-Detaches the given workspace, if it is attached
+#### `detach`
 
 |Arguments|Output to FIFO|
 |-|-|
 |`N`|`+2.1.N;`|
 
+Detaches the given workspace, if it is attached
+
 Note: N is the specified workspace (e.g. `custardctl workspace -detach 1` outputs `+2.1.1;` to the FIFO, and detaches workspace 1)
 
-#### `focus`
+---
 
-Focuses on the given workspace, detaching any attached workspaces
+#### `focus`
 
 |Arguments|Output to FIFO|
 |-|-|
 |`N`|`+2.2.N;`|
 
+Focuses on the given workspace, detaching any attached workspaces
+
 Note: N is the specified workspace (e.g. `custardctl workspace -focus 1` outputs `+2.2.1;` to the FIFO, and focuses on workspace 1)
+
+---
 
 # Outputting commands to the FIFO manually
 
