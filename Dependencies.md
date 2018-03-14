@@ -4,22 +4,22 @@ custard requires 4 dependencies to be compiled. Below are tables for each depend
 
 |OS|Package|
 |-|-|
-|Arch|libxcb|
+|Arch Linux|libxcb|
 
 # xcb-util
 
 |OS|Package|
 |-|-|
-|Arch|xcb-util|
+|Arch Linux|xcb-util|
 
 # xcb-util-wm
 
 |OS|Package|
 |-|-|
-|Arch|xcb-util-wm|
+|Arch Linux|xcb-util-wm|
 
 # xcb-util-xrm
 
 |OS|Package|
 |-|-|
-|Arch|xcb-uril-xrm|
+|Arch Linux|xcb-uril-xrm|
