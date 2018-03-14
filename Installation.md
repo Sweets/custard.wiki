@@ -1,14 +1,7 @@
 # Pre-Installation
 custard requires libxcb, xcb-util, xcb-util-wm, and xcb-util-xrm to be compiled.
 
-Below is a table that lists the dependency, as well as the package name that it can be installed with for a given distro. If your distro is not listed here, check the repositories for your distro. It would also be helpful if an issue was opened stating the name and package that provides the given dependency.
-
-| Dependency  | Distro | Package Name |
-|-------------|--------|--------------|
-| xcb         | Arch   | libxcb       |
-| xcb-util    | Arch   | xcb-util     |
-| xcb-util-wm | Arch   | xcb-util-wm  |
-| xcb-util-xrm| Arch   | xcb-util-xrm |
+Check the [Dependencies](https://github.com/Sweets/custard/wiki/Dependencies) page for the packages that provide custard's dependencies for various operating systems.
 
 If your distro does not provide one or any of the above dependencies, they can be cloned from various git repositories.
 
