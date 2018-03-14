@@ -1,4 +1,5 @@
 * **[Home](https://github.com/Sweets/custard/wiki)**
+* **[Dependencies](https://github.com/Sweets/custard/wiki/Dependencies)**
 
 * **[Installation](https://github.com/Sweets/custard/wiki/Installation)**
     * [Pre-installation](https://github.com/Sweets/custard/wiki/Installation#pre-installation)
