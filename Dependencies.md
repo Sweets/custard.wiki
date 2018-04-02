@@ -7,7 +7,8 @@ Note that some dependencies may be included with other packages on some distribu
 |OS|Package|
 |-|-|
 |Debian|xcb|
-|Arch Linux|libxcb|
+|Arch Linux|libxcb-devel|
+|Void Linux|libxcb|
 |Gentoo|x11-libs/libxcb|
 
 # xcb-util
@@ -15,6 +16,7 @@ Note that some dependencies may be included with other packages on some distribu
 |OS|Package|
 |-|-|
 |Arch Linux|xcb-util|
+|Void Linux|xcb-util-devel|
 |Gentoo|x11-libs/xcb-util|
 
 # xcb-util-wm
@@ -22,6 +24,7 @@ Note that some dependencies may be included with other packages on some distribu
 |OS|Package|
 |-|-|
 |Arch Linux|xcb-util-wm|
+|Void Linux|xcb-util-wm-devel|
 |Gentoo|x11-libs/xcb-util-wm|
 
 # xcb-util-xrm
@@ -29,11 +32,11 @@ Note that some dependencies may be included with other packages on some distribu
 |OS|Package|
 |-|-|
 |Arch Linux|xcb-util-xrm|
+|Void Linux|xcb-util-xrm-devel|
 |Gentoo|x11-libs/xcb-util-xrm|
 |Debian|libxcb-xrm-dev|
 
 # Miscellaneous/Other
-
 
 |OS|Packages|
 |-|-|
