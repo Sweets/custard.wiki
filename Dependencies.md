@@ -7,8 +7,8 @@ Note that some dependencies may be included with other packages on some distribu
 |OS|Package|
 |-|-|
 |Debian|xcb|
-|Arch Linux|libxcb-devel|
-|Void Linux|libxcb|
+|Arch Linux|libxcb|
+|Void Linux|libxcb-devel|
 |Gentoo|x11-libs/libxcb|
 
 # xcb-util
