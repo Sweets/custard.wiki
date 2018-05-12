@@ -26,14 +26,16 @@ Stops custard.
 
 |Arguments|Output to FIFO|
 |-|-|
-|`prev`|`+0.1.0;`|
-|`next`|`+0.1.1;`|
+|`north`|`+0.2.0;`|
+|`south`|`+0.2.1;`|
+|`west`|`+0.2.2;`|
+|`east`|`+0.2.3;`|
 
-Cycles focus to the next or previous window in the stack.
+Redirect focus to a window in a cardinal direction.
 
 ---
 
-Note: `custard` is the default target for custardctl, and does not need to be specified (e.g., running `custardctl -focus next` is perfectly fine, and is preferred even to running `custardctl custard -focus next`).
+Note: `custard` is the default target for custardctl, and does not need to be specified (e.g., running `custardctl -focus north` is perfectly fine, and is preferred even to running `custardctl custard -focus north`).
 
 ## window
 
@@ -43,10 +45,10 @@ Note: `custard` is the default target for custardctl, and does not need to be sp
 
 |Arguments|Output to FIFO|
 |-|-|
-|`up`|`+1.0.0;`|
-|`down`|`+1.0.1;`|
-|`left`|`+1.0.2;`|
-|`right`|`+1.0.3;`|
+|`north`|`+1.0.0;`|
+|`south`|`+1.0.1;`|
+|`west`|`+1.0.2;`|
+|`east`|`+1.0.3;`|
 
 Moves the focused window one unit on the grid in the given direction
 
@@ -56,10 +58,10 @@ Moves the focused window one unit on the grid in the given direction
 
 |Arguments|Output to FIFO|
 |-|-|
-|`up`|`+1.1.0;`|
-|`down`|`+1.1.1;`|
-|`left`|`+1.1.2;`|
-|`right`|`+1.1.3;`|
+|`north`|`+1.1.0;`|
+|`south`|`+1.1.1;`|
+|`west`|`+1.1.2;`|
+|`east`|`+1.1.3;`|
 
 Expands the focused window one unit on the grid in the given direction
 
@@ -69,10 +71,10 @@ Expands the focused window one unit on the grid in the given direction
 
 |Arguments|Output to FIFO|
 |-|-|
-|`up`|`+1.2.0;`|
-|`down`|`+1.2.1;`|
-|`left`|`+1.2.2;`|
-|`right`|`+1.2.3;`|
+|`north`|`+1.2.0;`|
+|`south`|`+1.2.1;`|
+|`west`|`+1.2.2;`|
+|`east`|`+1.2.3;`|
 
 Contracts the focused window one unit on the grid in the given direction
 
