@@ -32,12 +32,16 @@ Note that in custard, gaps are called margins. `margin_top`, `margin_bottom`, `m
 
 ### Types and sizes
 
-Windows can have one of four border types, as well as a specific size. If the border type is not `None` or `Single`, and the border size is greater than `0`, the total border size of a window is the border type times the border size in the settings.
+Windows can have one of four border types, as well as a specific size.
+
+If the border size is `Single`, the total border size is that value of `custard.outer_border_size`.
+If the border size is `Double` or `Triple`, the total border is is the value of `custard.inner_border_size` and two times `custard.outer_border_size` added together.
 
 |Setting|Default value|Possible values|
 |-|-|-|
 |`custard.border_type`|`None`|`None`, `Single`, `Double`, `Triple`|
-|`custard.border_size`|0|Any positive number|
+|`custard.inner_border_size`|0|Any positive number|
+|`custard.outer_border_size`|0|Any positive number|
 
 ### Border colors
 
