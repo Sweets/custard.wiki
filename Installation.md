@@ -1,5 +1,5 @@
 # Pre-Installation
-custard requires libxcb, xcb-util, xcb-util-wm, and xcb-util-xrm to be compiled.
+custard requires libxcb, xcb-util, and xcb-util-wm to be compiled.
 
 Check the [Dependencies](https://github.com/Sweets/custard/wiki/Dependencies) page for the packages that provide custard's dependencies for various operating systems.
 
@@ -9,7 +9,6 @@ If your distro does not provide one or any of the above dependencies, they can b
 $ git clone git://anongit.freedesktop.org/xcb/libxcb
 $ git clone git://anongit.freedesktop.org/xcb/util
 $ git clone git://anongit.freedesktop.org/xcb/util-wm
-$ git clone git://github.com/Airblader/xcb-util-xrm
 ```
 
 # Installation
