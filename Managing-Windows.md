@@ -26,7 +26,7 @@ Stops custard.
 
 |Arguments|Output to socket|
 |-|-|
-|N/A|`custard halt`|
+|`N M`|`custard configure N M`|
 
 Configures custard.
 
