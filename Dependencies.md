@@ -10,6 +10,7 @@ Note that some dependencies may be included with other packages on some distribu
 |Arch Linux|libxcb|
 |Void Linux|libxcb-devel|
 |Gentoo|x11-libs/libxcb|
+|OpenBSD|located in ports at /usr/ports/x11/xcb|
 
 # xcb-util
 
