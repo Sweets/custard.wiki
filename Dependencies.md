@@ -1,35 +1,14 @@
-custard requires 3 dependencies to be compiled. Below are tables for each dependency, as well as the package that provides the dependency for each distribution or operating system.
+custard requires 3 dependencies to be compiled. Below is a list of packages custard requires to be installed for a given operating system (or distribution in the case of Linux). If yours is not shown here, feel free to open an issue with your OS or distribution, and it will be looked into (providing package names helps as well).
 
-Note that some dependencies may be included with other packages on some distributions and may not be listed in the tables below. You may also need additional dependencies, so view the Miscellaneous table below.
+# Linux
 
-# xcb
-
-|OS|Package|
+|Distribution|Packages|
 |-|-|
-|Debian|xcb|
-|Arch Linux|libxcb|
-|Void Linux|libxcb-devel|
-|Gentoo|x11-libs/libxcb|
-|OpenBSD|located in ports at /usr/ports/x11/xcb|
+|Arch Linux|`libxcb`, `xcb-util`, `xcb-util-wm`|
+|Debian|`xcb`, `libxcb-ewmh-dev`, `libxcb-icccm4-dev`|
+|Gentoo|`x11-libs/libxcb`, `x11-libs/xcb-util`, `x11-libs/xcb-util-wm`|
+|Void Linux|`libxcb-devel`, `xcb-util-devel`, `xcb-util-wm-devel`|
 
-# xcb-util
+# OpenBSD
 
-|OS|Package|
-|-|-|
-|Arch Linux|xcb-util|
-|Void Linux|xcb-util-devel|
-|Gentoo|x11-libs/xcb-util|
-
-# xcb-util-wm
-
-|OS|Package|
-|-|-|
-|Arch Linux|xcb-util-wm|
-|Void Linux|xcb-util-wm-devel|
-|Gentoo|x11-libs/xcb-util-wm|
-
-# Miscellaneous/Other
-
-|OS|Packages|
-|-|-|
-|Debian|libxcb-ewmh-dev, libxcb-icccm4-dev|
+`xcb` in ports provides all of the required dependencies. This can be found at `/usr/ports/x11/xcb`, assuming ports is installed.
