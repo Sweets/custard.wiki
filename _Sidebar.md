@@ -1,9 +1,7 @@
 * **[Home](https://github.com/Sweets/custard/wiki)**
 * **[Dependencies](https://github.com/Sweets/custard/wiki/Dependencies)**
-    * [libxcb](https://github.com/Sweets/custard/wiki/Dependencies#xcb)
-    * [xcb-util](https://github.com/Sweets/custard/wiki/Dependencies#xcb-util)
-    * [xcb-util-wm](https://github.com/Sweets/custard/wiki/Dependencies#xcb-util-wm)
-    * [Miscellaneous/Other](https://github.com/Sweets/custard/wiki/Dependencies#miscellaneousother)
+    * [Linux](https://github.com/Sweets/custard/wiki/Dependencies#linux)
+    * [OpenBSD](https://github.com/Sweets/custard/wiki/Dependencies#openbsd)
 * **[Installation](https://github.com/Sweets/custard/wiki/Installation)**
     * [Pre-installation](https://github.com/Sweets/custard/wiki/Installation#pre-installation)
     * [Installation](https://github.com/Sweets/custard/wiki/Installation#installation)
