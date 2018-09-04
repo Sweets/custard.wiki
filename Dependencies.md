@@ -5,7 +5,7 @@ custard requires 3 dependencies to be compiled. Below is a list of packages cust
 |Distribution|Packages|
 |-|-|
 |Arch Linux|`libxcb`, `xcb-util`, `xcb-util-wm`|
-|Debian|`xcb`, `libxcb-ewmh-dev`, `libxcb-icccm4-dev`|
+|Debian|`xcb`, `libxcb-ewmh-dev`, `libxcb-icccm4-dev`, `libxcb-util0-dev`|
 |Gentoo|`x11-libs/libxcb`, `x11-libs/xcb-util`, `x11-libs/xcb-util-wm`|
 |Void Linux|`libxcb-devel`, `xcb-util-devel`, `xcb-util-wm-devel`|
 
