@@ -5,10 +5,6 @@
 * **[Installation](https://github.com/Sweets/custard/wiki/Installation)**
     * [Pre-installation](https://github.com/Sweets/custard/wiki/Installation#pre-installation)
     * [Installation](https://github.com/Sweets/custard/wiki/Installation#installation)
-        * [Automatic](https://github.com/Sweets/custard/wiki/Installation#automatic)
-        * [Manual](https://github.com/Sweets/custard/wiki/Installation#manual)
-    * [Post-installation](https://github.com/Sweets/custard/wiki/Installation#post-installation)
-
 * **[Configuration](https://github.com/Sweets/custard/wiki/Configuration)**
 
 * **[Managing Windows](https://github.com/Sweets/custard/wiki/Managing-Windows)**
