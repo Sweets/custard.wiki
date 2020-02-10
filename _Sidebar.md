@@ -10,11 +10,6 @@
     * [Post-installation](https://github.com/Sweets/custard/wiki/Installation#post-installation)
 
 * **[Configuration](https://github.com/Sweets/custard/wiki/Configuration)**
-    * [Configuring the virtual grid](https://github.com/Sweets/custard/wiki/Configuration#configuring-the-virtual-grid)
-    * [Window borders](https://github.com/Sweets/custard/wiki/Configuration#window-borders)
-        * [Types and sizes](https://github.com/Sweets/custard/wiki/Configuration#types-and-sizes)
-        * [Border colors](https://github.com/Sweets/custard/wiki/Configuration#border-colors)
-    * [Miscellaneous](https://github.com/Sweets/custard/wiki/Configuration#miscellaneous)
 
 * **[Managing Windows](https://github.com/Sweets/custard/wiki/Managing-Windows)**
     * [Using custardctl](https://github.com/Sweets/custard/wiki/Managing-Windows#using-custardctl)
