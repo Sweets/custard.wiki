@@ -12,6 +12,14 @@ $ git clone git://anongit.freedesktop.org/xcb/util-wm
 
 # Installation
 
+### Via Package Manager
+
+|Package Manager|Command|Note|
+|-|-|-|
+|KISS|`kiss b custard`, `kiss i custard`|Requires `community` to be enabled|
+
+### Manually Installation
+
 ```
 $ git clone https://github.com/Sweets/custard
 $ cd custard
