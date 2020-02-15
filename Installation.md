@@ -16,8 +16,7 @@ $ git clone git://anongit.freedesktop.org/xcb/util-wm
 
 |Package Manager|Command|Note|
 |-|-|-|
-|KISS|```kiss b custard
-kiss i custard```|Requires `community` to be enabled|
+|KISS|`kiss b custard`, `kiss i custard`|Requires `community` to be enabled|
 
 ### Manually Installation
 
