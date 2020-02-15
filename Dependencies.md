@@ -7,6 +7,7 @@ custard requires 4 major dependencies to be compiled, which may be split across 
 |Arch Linux  |`libxcb xcb-util xcb-util-wm`                           |
 |Debian Linux|`xcb libxcb-ewmh-dev libxcb-icccm4-dev libxcb-util0-dev libxcb-randr0-dev libpcre3-dev`|
 |Gentoo Linux|`x11-libs/libxcb x11-libs/xcb-util x11-libs/xcb-util-wm`|
+|KISS Linux|`pcre xcb-util xcb-util-wm`|
 |Void Linux  |`libxcb-devel xcb-util-devel xcb-util-wm-devel pcre-devel`|
 
 # OpenBSD
