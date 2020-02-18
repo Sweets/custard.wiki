@@ -1,1 +1,1 @@
-All of the information on this Wiki is up-to-date as of Friday August 31st, 2018.
+All of the information on this Wiki is up-to-date as of Monday February 17th, 2020.
